@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Interactive rating component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+    html, body{
+      width: 100vw;
+      height: 100vh;
+      background-color: hsl(216, 12%, 8%);
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Overpass", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: weight;
+      font-style: normal;
+      
+    }
+    .kwad{
+      width: 410px;
+      height: 410px;
+      border-radius: 25px;
+      background-color:hsl(213, 19%, 18%) ;
+      display: flex;
+      flex-direction: column;
+    }
+    .up1{
+      
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: hsl(214, 19%, 23%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+    }
+    .up{
+      width: 100%;
+      height: 22%;
+      display: flex;
+      align-items: center;
+      margin-left: 18px;
+    }
+    .m{
+      width: 100%;
+      height: 38%;
+      color: hsl(217, 12%, 63%);
+    }
+    .m p{
+      color: white;
+      font-size: 15px;
+      margin-left: 20px;
+    }
+    .m h1{
+      color: white;
+      margin-left: 20px;
+    }
+    .do{
+      width: 100%;
+      height: 20%;
+      display: flex;
+      flex-direction: row;
+      color: hsl(217, 12%, 63%);
+    }
+    .new-lined::after{
+      content: "";
+      display: block;
+      
+      
+    }
+    .new-lined{
+      line-height: 150%;
+      margin-left: 20px;
+    }
+    .up2{
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: hsl(214, 19%, 23%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-left: 25px ;
+      margin-top: 20px;
+
+    }
+    .down{
+      width: 100%;
+      height: 20%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+    }
+    .tel{
+      width: 90%;
+      height: 50%;
+      background-color: hsl(25, 97%, 53%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50px;
+      font-weight: 600;
+      margin-top: -20px;
+
+    }
+    
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+ <div class="kwad">
+<div class="up"><div class="up1"><img src="images/icon-star.svg" alt=""></div></div>
+<div class="m"><p><h1>How did we do?</h1></p><span class="new-lined">Please let us know how we did with your support</span>
+  <span class="new-lined">request. All feedback is appreciated to help us</span>
+  <span class="new-lined">improve our offering!</span></div>
+<div class="do">
+  <div class="up2">1</div>
+  <div class="up2">2</div>
+  <div class="up2">3</div>
+  <div class="up2">4</div>
+  <div class="up2">5</div>
+</div>
+<div class="down"><div class="tel">SUBMIT</div></div>
+
+
+
+
+ </div>
+
+ 
+
+   
+
+ 
+
+ <!-- 
+
+  Submit Rating state end -->
+
+  <!-- Thank you state start -->
+
+   <!--You selected Add rating here --> 
+
+ <!-- We appreciate you taking the time to give a rating. If you ever need more support, 
+  don’t hesitate to get in touch!
+ --> 
+  <!-- Thank you state end -->
+
+  
+  
+  
+</body>
+</html>
